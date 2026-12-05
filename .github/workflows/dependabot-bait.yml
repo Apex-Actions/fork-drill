@@ -1,0 +1,11 @@
+name: dependabot-bait
+
+# APEX-393/394: an outdated action for Dependabot to bump. Dispatch only — it never runs on its own.
+on:
+  workflow_dispatch:
+
+jobs:
+  bait:
+    runs-on: apex-2core
+    steps:
+      - uses: actions/setup-node@v3

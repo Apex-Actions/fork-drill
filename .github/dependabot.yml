@@ -1,0 +1,9 @@
+# APEX-393/394: Dependabot exists here only to start a run Apex must treat as Dependabot's. The bait is
+# dependabot-bait.yml, which names an old action and never runs.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 1
