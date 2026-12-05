@@ -1,0 +1,13 @@
+name: environment-drill
+
+# APEX-348/349: one job behind `env-drill`, an environment added on the repository page's Environments tab, then
+# edited and deleted while this job waits. Dispatch only.
+on:
+  workflow_dispatch:
+
+jobs:
+  gated:
+    runs-on: apex-2core
+    environment: env-drill
+    steps:
+      - run: echo "the environment let this job through"
