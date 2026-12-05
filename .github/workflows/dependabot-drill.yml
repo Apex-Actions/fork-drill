@@ -4,6 +4,7 @@ name: dependabot-drill
 # read-only GITHUB_TOKEN unless permissions: raises it. Presence only, never a value.
 on:
   pull_request:
+  workflow_dispatch:
 
 jobs:
   observe:
